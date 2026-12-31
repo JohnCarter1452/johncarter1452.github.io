@@ -1,0 +1,54 @@
+/* CARTER DIGITAL — services */
+#services .fold h3{font-size:clamp(1.7rem,2.72vw,3.35rem)}
+#services .fold h3 button{
+  grid-template-columns:clamp(46px,6.6vw,120px) minmax(0,1fr) auto;
+  padding:.66em 0;min-height:76px;line-height:1.16
+}
+#services .fold button span{text-wrap:balance;padding-right:.5em;overflow-wrap:break-word}
+#services .fold button small{letter-spacing:0}
+#services .serviceInfo{grid-template-columns:minmax(0,1fr) minmax(0,1.55fr) minmax(0,.95fr);gap:4.75%;align-items:start}
+#services .serviceInfo p:first-child{color:var(--silver);margin-top:0}
+#services .serviceInfo ul{display:grid;gap:.4em;list-style:none;margin-top:.65rem}
+#services .serviceInfo li{
+  position:relative;padding-left:1.22em;
+  font-size:clamp(1rem,1.14vw,1.3rem);line-height:1.5;color:var(--silver);font-weight:470
+}
+#services .serviceInfo li:before{content:"";width:.57em;height:1px;left:0;top:.75em;background:var(--blue);position:absolute}
+#services .serviceInfo .btn{white-space:normal}
+#calculator .inputs>label,#contacts .inputs .formGrid>label{min-width:0;grid-template-columns:minmax(0,1fr)}
+#calculator .options label{min-width:0;overflow-wrap:anywhere}
+#calculator .options input{flex-shrink:0}
+#calculator .sketch strong{overflow-wrap:anywhere}
+@media(max-width:1100px){
+  #services .serviceInfo{grid-template-columns:minmax(0,.83fr) minmax(0,1.4fr) minmax(0,.94fr);gap:3%}
+  #services .serviceInfo p{font-size:1rem;line-height:1.55}
+  #services .serviceInfo .btn{font-size:.92rem;padding:.9em 1em}
+  #contacts .formGrid select,#calculator .inputs select{padding-inline:.6em}
+}
+@media(max-width:900px){
+  #services .serviceInfo{grid-template-columns:minmax(0,1fr) minmax(0,1.45fr);gap:1.6rem 5%}
+  #services .serviceInfo>div:nth-child(2){grid-column:2;grid-row:1/span 2}
+  #services .serviceInfo .btn{margin-top:1.25rem}
+}
+@media(max-width:760px){
+  #services .fold h3{font-size:clamp(1.3rem,5.15vw,1.85rem)}
+  #services .fold h3 button{grid-template-columns:2rem minmax(0,1fr) auto;min-height:72px;padding:.8em 0;gap:.4rem;line-height:1.2}
+  #services .serviceInfo{grid-template-columns:minmax(0,1fr);gap:1.5rem;padding-top:.5rem}
+  #services .serviceInfo>div:nth-child(2){grid-column:auto;grid-row:auto}
+  #services .serviceInfo .illustration{aspect-ratio:2.1;max-height:14rem;width:100%}
+  #services .serviceInfo p{line-height:1.55}
+  #services .serviceInfo>div:last-child{border-top:1px solid var(--line);padding-top:1.2rem}
+  #services .serviceInfo>div:last-child h4:not(:first-child){margin-top:1rem}
+}
+@media(max-width:420px){
+  #calculator .options{grid-template-columns:1fr}
+  #services .fold h3 button{grid-template-columns:1.6rem minmax(0,1fr) auto}
+  #services .fold button svg{width:21px;height:21px}
+}
+@media(max-width:360px){
+  #services .fold h3{font-size:1.18rem}
+  #contacts .formGrid select,#calculator .inputs select{padding-inline:.38em}
+}
+@media(min-width:1101px){
+  #contacts .formGrid>label:nth-child(-n+2){grid-column:1/-1}
+}
